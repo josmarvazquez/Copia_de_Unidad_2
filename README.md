@@ -28,4 +28,4 @@ En cada uno se aplican la llave primaria autoincremental, `NOT NULL` y `DEFAULT`
 - **Colab:** abrir `Tarea_Unidad2_DML.ipynb` en [Google Colab](https://colab.research.google.com/) y elegir *Entorno de ejecución → Ejecutar todas*.
 - **Scripts .sql:** se pueden ejecutar en cualquier cliente de SQLite, por ejemplo `sqlite3 tarea.db < ejercicio1_comida.sql`.
 
-Enlace al notebook en Colab: _(pega aquí tu enlace)_
+Enlace al notebook en Colab: https://colab.research.google.com/drive/1Xew0_dAIO4csrR4jDZpwdzWLaNH7jXCD#scrollTo=PKaiqurtEqDy
